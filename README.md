@@ -78,8 +78,40 @@ The original recorded run used a CPU, Python 3.13.18, PyTorch 2.14.1+cpu, Torchv
 | `paired_errors.pdf` | Induced error graph in PDF format. |
 | `paired_errors.png` | The same graph in PNG format. |
 
-## Scope and references
+## Scope 
 
 The experiment evaluates one CNN trained with one random seed on cropped traffic-sign images. It measures the effect of digital image changes. Assessing their effect on a vehicle would require further testing across camera frames and vehicle actions.
 
-The bibliography in `latex/` contains the references used in the paper. Each entry includes an `annote` field explaining its relevance to the seminar topic. The physical STOP-sign photograph is credited to Eykholt and colleagues in its caption.
+
+## Relevance of the references
+
+- **Eykholt et al. (2018)** demonstrate physical attacks on
+  traffic-sign classifiers. Their study provides the physical
+  stop-sign example discussed in this paper.
+
+- **Goodfellow et al. (2015)** introduce FGSM, the adversarial
+  attack implemented in this project.
+
+- **Sato et al. (2021)** examine attacks on automated lane
+  centering. Their work helps explain how perception errors
+  can affect vehicle behavior.
+
+- **Stallkamp et al. (2012)** describe GTSRB, the traffic-sign
+  benchmark used to train and test the CNN.
+
+- **Torchvision contributors** provide the GTSRB loader used
+  to download and read the dataset.
+
+- **Kingma and Ba (2015)** introduce Adam, the optimizer used
+  to update the CNN weights during training.
+
+- **Madry et al. (2018)** explain robustness through the
+  worst-case loss within a bounded set of input changes.
+  Their work informs the discussion of the experiment's limits.
+
+- **Athalye et al. (2018)** show how unreliable gradients can
+  make defenses appear effective. Their findings support
+  caution when interpreting unsuccessful gradient-based attacks.
+
+These relevance notes are also included in the `annote` fields
+of the BibTeX entries in the `latex` folder.
