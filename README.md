@@ -28,6 +28,12 @@ Each RGB image is resized to 32 × 32 pixels and scaled to the range 0–1. The 
 
 The network is trained from scratch for five epochs using cross-entropy loss and Adam, with a learning rate of 0.001, a batch size of up to 128 and a random seed of 42. The full training split is used without a separate validation set. The fifth checkpoint is fixed in advance and used for testing.
 
+Dataset information is available from the
+[German Traffic Sign Benchmarks project](https://github.com/houbensebastian/GermanTrafficSignBenchmarks#gtsrb--german-traffic-sign-recognition-benchmark).
+
+The notebooks download the required GTSRB images and labels
+automatically through Torchvision.
+
 ## Evaluation and main results
 
 The trained weights stay fixed during evaluation. Both changes use levels of 0, 1, 2, 4 and 8 divided by 255. Each level starts from the original resized image. Values are clipped to the range 0–1.
