@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "epochs": 5,
+  "batch_size": 128,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "train_images": 26640,
+  "test_images": 12630,
+  "device": "cpu",
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "pillow": "11.3.0",
+  "training_loss": [
+    2.070984123240004,
+    0.5182777781207282,
+    0.23041109768254264,
+    0.13618753804369374,
+    0.09632595208495878
+  ]
+}
